@@ -4,9 +4,11 @@ from dotenv import load_dotenv
 import streamlit as st
 import random
 import logging
+from pathlib import Path
 
+BASE_DIR = Path(__file__).resolve().parent
 
-
+DATA_PATH = BASE_DIR / "data" / "infos.md"
 
 load_dotenv()
 logger = logging.getLogger(__name__)
@@ -141,7 +143,7 @@ def ask(question: str):
     
     try:
         
-        contexte = read_md(r"data\infos.md")
+        contexte = read_md(DATA_PATH)
         response = client.chat_completion(
         model="meta-llama/Llama-3.1-8B-Instruct",
         messages=[
