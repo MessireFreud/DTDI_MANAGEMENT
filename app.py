@@ -305,7 +305,7 @@ st.markdown("""
 # En-tete institutionnel
 st.markdown("""
     <div class="hero">
-        <div class="badge">SGOI-Benin • Orientation en amont</div>
+        <div class="badge">SIOU-MTDI • Orientation en amont</div>
         <h1>Assistant virtuel d'accueil du Ministère de la Transformation Digitale et de l'Innovation</h1>
         <p class="subtitle">Service d'orientation administrative pour citoyens, entreprises et agents publics : identification de la bonne direction, clarification des procédures et information sur les activités du ministère.</p>
     </div>
@@ -319,7 +319,7 @@ st.markdown("""
         </div>
         <div class="mission-card">
             <h4>Informations officielles</h4>
-            <p>Réponses fondées en priorité sur le document de contexte et les directives institutionnelles disponibles.</p>
+            <p>Réponses fondées en priorité sur les documents et directives officielles du ministère.</p>
         </div>
         <div class="mission-card">
             <h4>Assistance claire et accessible</h4>
@@ -339,7 +339,7 @@ with st.sidebar:
     st.markdown("---")
     st.markdown("### Champ d'action")
     st.markdown("""
-    - Organisation des directions (Digitalisation, Numérique, ASIN, SBIN)
+    - Organisation des directions (Digitalisation, Numérique), agences (ASIN, ANIP) et sociétés (SBIN)
     - Orientation sur les procédures et interlocuteurs
     - Accompagnement des demandes administratives numériques
     """)
@@ -402,6 +402,6 @@ if prompt:
 st.markdown("""
     <div class="footer">
         <p>Plateforme d'assistance conversationnelle • Ministère de la Transformation Digitale et de l'Innovation</p>
-        <p style="margin-top: 0.35rem; font-size: 0.74rem;">Conçu pour l'orientation en amont des démarches publiques dans le cadre du projet SGOI-Benin.</p>
+        <p style="margin-top: 0.35rem; font-size: 0.74rem;">Conçu pour l'orientation en amont des démarches publiques dans le cadre du projet SIOU-MTDI.</p>
     </div>
 """, unsafe_allow_html=True)
