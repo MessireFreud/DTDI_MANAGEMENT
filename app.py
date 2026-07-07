@@ -369,7 +369,7 @@ else:
         "Je veux digitaliser un service public, vers qui me tourner ?",
         "Comment contacter la direction du Numérique ?",
         "Je suis une entreprise, quelle structure du ministère peut m'accompagner ?",
-        "Quelle différence entre orientation SGOI et portail national ?"
+        "Quelle différence entre orientation SIOU et portail national ?"
     ]
     for suggestion in suggestions:
         st.markdown(f'<span class="suggestion-pill">{suggestion}</span>', unsafe_allow_html=True)
