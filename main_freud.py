@@ -2,6 +2,7 @@ import os
 from huggingface_hub import InferenceClient
 from dotenv import load_dotenv
 import streamlit as st
+from utils import build_context
 import random
 import logging
 from pathlib import Path
@@ -23,10 +24,6 @@ client = InferenceClient(token=hugging_face_key)
 
 
 
-def read_md(path :str):
-    with open(path) as f:
-        infos = f.read()
-    return infos
 
 
 def template_system(context ):
@@ -144,7 +141,7 @@ def ask(question: str):
     
     try:
         
-        contexte = read_md(DATA_PATH)
+        contexte = build_context( question= question , data_path=DATA_PATH)
         response = client.chat_completion(
         model="meta-llama/Llama-3.1-8B-Instruct",
         messages=[

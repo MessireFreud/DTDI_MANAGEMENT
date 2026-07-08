@@ -1,12 +1,15 @@
 # Base documentaire — Ministère du Numérique et de la Digitalisation (Bénin)
 
-> Compilation structurée de quatre sources. Chaque source est reproduite intégralement et sans omission, à des fins d'indexation et de recherche (RAG).
+> Compilation structurée de sept sources. Chaque source est reproduite intégralement et sans omission, à des fins d'indexation et de recherche (RAG).
 >
 > **Sommaire**
 > 1. Procès-verbal de passation de service — Direction de la Digitalisation (novembre 2020)
-> 2. Arrêté n° 011/MND/DC/SGM/CTJ/DAF/CJ/SA/024SGG du 27 août 2020 — attributions, organisation et fonctionnement des directions techniques
-> 3. Décret n° 2021-308 du 09 juin 2021 — attributions, organisation et fonctionnement du Ministère
-> 4. Décret n° 2021-401 du 28 juillet 2021 — structure-type des ministères
+> 2. Procès-verbal de passation de service — Direction du Numérique (mai 2023)
+> 3. Attributions et fonctionnement de l'Agence des Systèmes d'Information et du Numérique (ASIN)
+> 4. Attributions et fonctionnement de la Société Béninoise d'Infrastructures Numériques (SBIN S.A.)
+> 5. Arrêté n° 011/MND/DC/SGM/CTJ/DAF/CJ/SA/024SGG du 27 août 2020 — attributions, organisation et fonctionnement des directions techniques
+> 6. Décret n° 2021-308 du 09 juin 2021 — attributions, organisation et fonctionnement du Ministère
+> 7. Décret n° 2021-401 du 28 juillet 2021 — structure-type des ministères
 
 ---
 
@@ -55,9 +58,244 @@ Il est important de rappeler qu'après la scission du Ministère de l'Économie 
 | 5 | Organisation de la Semaine du Numérique (SENUM) | En cours. TDR des activités devant être à la charge du Budget national élaborés et transmis à la DAF pour mobilisation des ressources. |
 | 6 | Achat du carburant | Trois trimestres de carburant acquis. |
 
+L'ex-DGENP, dans son fonctionnement quotidien, est impliquée dans plusieurs autres activités du secteur au plan national comme international.
+
+### III. Point des ressources humaines, matérielles et financières
+
+#### Ressources humaines
+
+Le processus de redéploiement du personnel est en cours au niveau de l'administration du MND pour la répartition efficace des ressources humaines disponibles dans la Direction de la Digitalisation (DD) et la Direction du Numérique (DN).
+
+Toutefois, les détails de l'effectif du personnel de l'ex-DGENP, autrement dit des deux directions DD et DN confondues, se présentent comme suit :
+
+| N° | Nom et prénoms / Service | Bureau | Rôles du service | Contact |
+|----|--------------------------|--------|------------------|---------|
+| 1 | AKPOLI Tchabili Rodolphe<br>Service du Développement des Compétences et Entrepreneuriat Numériques | A101 | contribuer au développement de l'entrepreneuriat numérique<br>s'assurer de la vulgarisation du schéma directeur national des systèmes d'information et de sa mise en œuvre | 0178457845 |
+| 2 | AHEHEHINNOU Martial<br>Service de l'Administration Électronique et de la Dématérialisation | A301 | Traitement des demandes d'audience à la Direction de la Digitalisation<br>Suivi et encadrement des stagiaires de la Direction de la Digitalisation<br>Traitement des communications à la Direction de la Digitalisation | 0132252525 |
+
+#### Ressources matérielles et financières
+
+En termes de ressources matérielles, un véhicule leasing immatriculé BN 2776 RB a été affecté à la DGENP. Cette année 2020, la DGENP n'a bénéficié à ce jour d'aucun matériel ni de fourniture de bureau.
+
+En termes de ressources financières, il ne s'agit que de la dotation du carburant. Le solde disponible au jour de la présente passation de service est d'un million cinq cent cinquante mille (1 550 000) francs CFA de carburant à partager entre les deux directions. Ce qui veut dire qu'il reviendra pour chaque direction un montant de sept cent soixante-quinze mille (775 000) de carburant. La quote-part de la Direction de la Digitalisation a été remise à son Directeur en présence de l'Inspecteur Général du Ministère.
+
+### IV. Point des dossiers en instance
+
+Il s'agit entre autres de poursuivre :
+
+- l'élaboration de la stratégie de développement des contenus numériques et audiovisuels ;
+- l'organisation de la SENUM 2020 ;
+- le suivi de l'étude relative à l'élaboration d'un cadre organisationnel et d'un plan d'inspection pour l'organe de contrôle des prestataires de services de confiance dans le domaine des communications électroniques.
+
+Autres dossiers courants :
+
+- membre du comité technique du projet pour le développement du Capital Humain (PCH), conformément à l'arrêté portant création, attribution, organisation et fonctionnement du cadre institutionnel du Projet pour le développement du Capital Humain ;
+- participation à la conférence DigitalRH 2020-2025.
+
+### V. Difficultés dans l'exécution des activités
+
+Les difficultés de la direction peuvent se résumer ainsi qu'il suit :
+
+- le manque de personnel engagé pour le travail, ce qui constitue une limite au meilleur rendement de la direction ;
+- le manque de formations nécessaires pour le peu de personnel qui anime cette direction afin de renforcer leurs capacités dans l'exécution de leurs tâches quotidiennes ;
+- le non-déblocage et/ou le retard de décaissement des crédits sur le PIP, ce qui entrave la bonne exécution des activités ;
+- la non-disponibilité des ressources pour mener à temps les activités ;
+- les difficultés de validation des TDR des activités de la direction ;
+- l'absence de motivation pour le personnel.
+
+### VI. Perspectives
+
+En ce qui concerne les perspectives, les efforts devront être concentrés sur :
+
+- le renforcement des capacités en ressources humaines, matérielles et financières de la direction ;
+- la responsabilisation des cadres au sein de chacune des nouvelles directions DD et DN ;
+- l'exploration des pistes de motivation et de sédentarisation du peu de personnel engagé pour le travail, en vue d'éviter la surcharge de travail aux directeurs.
+
+### Liste des documents transmis
+
+- PTA 2020 de l'ex-DGENP ;
+- AOF des directions techniques du MND ;
+- TDR et rapports de l'étude relative à l'élaboration d'un cadre organisationnel et d'un plan d'inspection pour l'organe de contrôle des prestataires de services de confiance dans le domaine des communications électroniques ;
+- projet de PTA 2021 pour la DD ;
+- point des activités startup.
+
 ---
 
-## 2. Arrêté n° 011/MND/DC/SGM/CTJ/DAF/CJ/SA/024SGG du 27 août 2020 — attributions, organisation et fonctionnement des directions techniques
+## 2. Procès-verbal de passation de service — Direction du Numérique (mai 2023)
+
+*Attributions et fonctionnement de la Direction du Numérique — mai 2023.*
+
+L'an deux mil vingt-trois et le [date non renseignée] a eu lieu à la Direction du Numérique la passation de service entre Monsieur Houégnon Geoffroy BONOU, Directeur du Numérique sortant, et Monsieur [nom non renseigné], Directeur du Numérique entrant. La passation a concerné la cession de la Direction du Numérique à Monsieur [nom non renseigné].
+
+Elle s'est déroulée sous la supervision de Monsieur Eugène ALLEY, Inspecteur Général du Ministère.
+
+Le présent procès-verbal de passation de service est composé des points ci-après :
+
+1. Missions assignées à la Direction du Numérique ;
+2. Point de l'exécution des activités du PTA 2023 de la direction ;
+3. Point des ressources humaines, matérielles et financières ;
+4. Point des dossiers en instance ;
+5. Difficultés dans l'exécution des activités ;
+6. Perspectives.
+
+### I. Missions assignées à la Direction du Numérique
+
+La Direction du Numérique est chargée de :
+
+- élaborer la politique de développement des infrastructures, des usages et des contenus numériques et s'assurer de la mise en œuvre des stratégies et des réformes y relatives ;
+- contribuer à l'élaboration et à la mise en œuvre des accords de coopération ;
+- veiller à la mise en place des infrastructures numériques de collecte, de communication, de transmission et de la connectivité, y compris en zone rurale ;
+- définir le cadre réglementaire nécessaire au développement du numérique ;
+- veiller à l'élaboration de la politique et assurer la supervision de la mise en œuvre des stratégies d'accès au service universel des communications électroniques ;
+- assurer, en collaboration avec les autres structures de l'État, le suivi des indicateurs des réformes relatives à l'économie numérique ;
+- veiller à une gestion optimale des ressources rares de l'État et à la mise en œuvre des régimes juridiques relatifs au secteur des communications électroniques ;
+- traiter les communications ;
+- traiter les demandes d'audience sur les questions liées au numérique ;
+- assurer le suivi des activités de la Direction du Numérique avec les services de la Personne Responsable des Marchés Publics ;
+- veiller à l'égalité et à la promotion du genre dans le secteur du numérique ;
+- contribuer à l'appui aux ministères et aux autres structures administratives dans la définition et la mise en œuvre de leurs projets numériques.
+
+Cette direction est créée par arrêté n° 011/MND/DC/SGM/CTJ/DAF/CJ/SA/024SGG du 27 août 2020 portant attributions, organisation et fonctionnement des directions techniques du Ministère du Numérique et de la Digitalisation. Elle est composée, outre le secrétariat, de trois (03) services :
+
+- le Service des Technologies Numériques et de la Connectivité (STNC) ;
+- le Service des Usages Numériques et des Communications Électroniques (SUNCE) ;
+- le Service du Suivi des Réformes et des Indicateurs de l'Économie Numérique (SSRIEN).
+
+### II. Point de l'exécution des activités du PTA 2023 de la direction
+
+En tant que direction technique du Ministère du Numérique et de la Digitalisation, la Direction du Numérique a inscrit au titre de son Plan de Travail Annuel 2023 une dizaine d'activités dont la liste et le niveau d'avancement dans l'exécution figurent dans le tableau qui suit. La dixième activité, dénommée « Mise en œuvre d'un Plan d'Actions de Réinstallation (PAR) dans le cadre de la réalisation des travaux de construction du réseau métropolitain à fibre optique à Parakou » et qui sera exécutée par appel de fonds en vue du dédommagement des populations affectées par le projet, est aussi actuellement en cours.
+
+En ce qui concerne les autres activités, la situation est la suivante :
+
+- cinq (05) ont leurs termes de référence validés et envoyés à la PRMP pour le processus de passation des marchés ;
+- dans les quatre (04) activités restantes, deux (02) ont leurs termes de référence en cours de validation, tandis que les observations, recommandations et orientations de l'autorité sont en train d'être prises en compte pour le reste.
+
+Aussi, d'autres activités hors PTA sont-elles exécutées par la direction, comme :
+
+- celles entrant dans le volet numérique du « Programme d'Accélération du Développement de la commune de Bantè (ProSaD) » ;
+- celles du Projet de Connectivité des communes frontalières du Bénin.
+
+Le point d'exécution des activités inscrites au PTA 2023 de la direction se présente comme suit :
+
+| N° | Activités inscrites au PTA 2023 | Niveau de réalisation |
+|----|---------------------------------|-----------------------|
+| 1 | Préparation de la mise en œuvre de la réforme sur la réglementation du déploiement des réseaux locaux numériques | TDR validés et fiche de financement élaborée dans SYCOREF ; processus de passation en cours au niveau de la PRMP avec le lancement de l'AMI. |
+| 2 | Élaboration des textes réglementaires relatifs à la mise en œuvre de la réforme sur la réglementation du déploiement des réseaux locaux numériques pour toute construction à usages professionnels ou collectifs | TDR validés et fiche de financement élaborée dans SYCOREF ; processus de passation en cours au niveau de la PRMP avec le lancement de l'AMI. |
+| 3 | Élaboration du guide d'assistance au suivi des infrastructures numériques au profit des RSI | Non réalisée. TDR élaborés, pré-validés et en attente de validation par l'autorité. |
+| 4 | Réalisation de benchmark pour la mise en œuvre de camouflage des antennes des opérateurs mobiles dans certaines zones | TDR validés et fiche de financement élaborée dans SYCOREF ; processus de passation en cours au niveau de la PRMP avec le lancement de l'AMI. |
+| 5 | Réalisation d'une étude sur la mise en place d'un guichet national et de la plateforme pour la déclaration et le suivi des travaux en matière d'infrastructures de télécommunications | Non réalisée. TDR élaborés, pré-validés et en attente de validation par l'autorité. |
+| 6 | Élaboration d'un plan de migration de l'IPv4 vers l'IPv6 | TDR validés et fiche de financement élaborée dans SYCOREF ; processus de passation en cours au niveau de la PRMP avec le lancement de l'AMI. |
+| 7 | Réalisation d'une étude sur l'optimisation de la consommation électrique relative au réseau TNT | Non réalisée. TDR élaborés, pré-validés et en attente de validation par l'autorité. |
+| 8 | Réalisation d'une étude sur l'état des lieux des référentiels et évaluation des usages des socles communs de l'administration publique et des collectivités locales | Non réalisée. TDR élaborés, pré-validés et en attente de validation par l'autorité. |
+| 9 | Organisation d'un atelier de formation des cadres sur les technologies émergentes (IA, Big Data, IoT) en partenariat avec les partenaires (GSMA, HUAWEI, INTEL, etc.) | Non réalisée. TDR élaborés, pré-validés et en attente de validation par l'autorité. |
+
+La Direction du Numérique, dans son fonctionnement quotidien, est impliquée dans plusieurs autres activités du secteur au plan national comme international.
+
+### III. Point des ressources humaines, matérielles et financières
+
+#### Ressources humaines
+
+L'effectif du personnel de la Direction du Numérique se présente comme suit :
+
+| N° | Nom et prénoms / Service | Bureau | Rôles du service | Contact |
+|----|--------------------------|--------|------------------|---------|
+| 1 | TAMADAHO S. Angelo Romaric<br>Service des Technologies Numériques et de la Connectivité (STNC) | A302 | élaborer la politique de développement des infrastructures, des usages et des contenus numériques et s'assurer de la mise en œuvre des stratégies et des réformes y relatives<br>veiller à la mise en place des infrastructures numériques de collecte, de communication, de transmission et de la connectivité, y compris en zone rurale<br>contribuer à l'élaboration et à la mise en œuvre des accords de coopération<br>définir le cadre réglementaire nécessaire au développement du numérique<br>contribuer à l'appui aux ministères et aux autres structures administratives dans la définition et la mise en œuvre de leurs projets numériques<br>suivi et encadrement des stagiaires de la Direction du Numérique | 0166515150 |
+| 2 | AKANKOSSI Adébiy Rolland Mariano<br>Service des affaires courantes de la Direction du Numérique | C307 | gestion des congés<br>logistique et comptabilité matière de la Direction du Numérique | 0137444444 |
+| 3 | TOKPA Codjo Romain<br>Service des Usages Numériques et des Communications Électroniques (SUNCE) | C306 | veiller à l'égalité et à la promotion du genre dans le secteur du numérique<br>traitement des communications de la Direction du Numérique<br>traitement des demandes d'audience sur les questions liées au numérique à la Direction du Numérique<br>suivi des activités de la Direction du Numérique avec les services de la Personne Responsable des Marchés Publics | 01229229 |
+
+#### Ressources matérielles
+
+En termes de ressources matérielles, un véhicule leasing immatriculé BN 2776 RB a été affecté à la Direction du Numérique. Cette année 2023, la DN n'a bénéficié à ce jour d'aucun matériel ni de fourniture de bureau. (Voir le détail des ressources matérielles en annexe.)
+
+#### Ressources financières
+
+En termes de ressources financières, il ne s'agit que de la dotation du carburant. Le solde disponible au jour de la présente passation de service est d'un million cinq cent cinquante mille (1 550 000) francs CFA de carburant, qui a été remis au Directeur du Numérique entrant en présence de l'Inspecteur Général du Ministère.
+
+### IV. Point des dossiers en instance
+
+Il s'agit entre autres de poursuivre :
+
+- l'élaboration de la stratégie de développement des contenus numériques et audiovisuels ;
+- l'organisation de la SENUM 2020 ;
+- le suivi de l'étude relative à l'élaboration d'un cadre organisationnel et d'un plan d'inspection pour l'organe de contrôle des prestataires de services de confiance dans le domaine des communications électroniques.
+
+Autres dossiers courants :
+
+- membre du comité technique du projet pour le développement du Capital Humain (PCH), conformément à l'arrêté portant création, attribution, organisation et fonctionnement du cadre institutionnel du Projet pour le développement du Capital Humain ;
+- participation à la conférence DigitalRH 2020-2025.
+
+### V. Difficultés dans l'exécution des activités
+
+Les difficultés de la direction peuvent se résumer ainsi qu'il suit :
+
+- le manque de matériels de travail (matériels informatiques et fournitures de bureau) pour l'exécution des différentes missions de la direction ;
+- le manque de personnel engagé pour le travail, ce qui constitue une limite au meilleur rendement de la direction ;
+- le manque de formations nécessaires pour le peu de personnel qui anime cette direction afin de renforcer leurs capacités dans l'exécution de leurs tâches quotidiennes ;
+- la non-disponibilité des ressources pour mener à temps les activités ;
+- l'absence de motivation pour le personnel.
+
+### VI. Perspectives
+
+En ce qui concerne les perspectives, les efforts devront être concentrés sur :
+
+- le renforcement des capacités en ressources humaines, matérielles et financières de la direction ;
+- le recyclage périodique du personnel sur l'appropriation des différentes plateformes utiles à l'accomplissement des missions de la direction ;
+- une meilleure responsabilisation des cadres au sein de la Direction du Numérique ;
+- l'exploration des pistes de motivation et de sédentarisation du peu de personnel engagé pour le travail, en vue d'éviter la surcharge de travail aux directeurs.
+
+### Liste des documents transmis
+
+- PTA 2023 de la direction ;
+- AOF de ladite direction ;
+- TDR et rapports de l'étude relative à l'élaboration d'un cadre organisationnel et d'un plan d'inspection pour l'organe de contrôle des prestataires de services de confiance dans le domaine des communications électroniques.
+
+---
+
+## 3. Attributions et fonctionnement de l'Agence des Systèmes d'Information et du Numérique (ASIN)
+
+L'Agence des Systèmes d'Information et du Numérique (ASIN) est le bras opérationnel de l'État béninois chargé de la mise en œuvre de la stratégie numérique nationale. Créée par le décret n° 2022-324 du 1er juin 2022, elle est issue de la fusion de quatre anciennes agences sectorielles (ADN, ASSI, ANSSI et ABSU-CEP) afin de centraliser, rationaliser et optimiser les ressources publiques.
+
+L'ASIN fonctionne sous une double tutelle ministérielle :
+
+- **Tutelle technique** : Ministère du Numérique et de la Digitalisation ;
+- **Tutelle financière** : Ministère de l'Économie et des Finances.
+
+### Attributions et missions principales
+
+L'ASIN a pour mission globale l'exécution des projets liés au développement des systèmes d'information sécurisés et des infrastructures numériques au Bénin. Ses attributions se déclinent en plusieurs grands axes de compétences :
+
+#### 1. Gestion des infrastructures et des services
+
+- **Planification et assistance** : accompagner les ministères sectoriels dans la mise en œuvre de leurs projets numériques ;
+- **Plateformes transversales** : conduire le déploiement des outils d'infrastructure et des socles numériques communs à l'ensemble de l'administration publique ;
+- **Aménagement numérique** : contribuer au désenclavement numérique du territoire et assurer le service universel des télécommunications.
+
+#### 2. Sécurité des systèmes d'information (cybersécurité)
+
+- **Contrôle et hébergement** : garantir la souveraineté des données de l'État en sécurisant l'hébergement des informations critiques des organismes d'importance vitale (OIV) ;
+- **Suivi de la sécurité numérique** : veiller à l'application des schémas directeurs de sécurité des systèmes d'information et des réseaux dans les secteurs public et privé.
+
+#### 3. Innovation et conduite du changement
+
+- **Veille technologique** : piloter l'innovation à l'échelle gouvernementale et suivre les tendances technologiques mondiales ;
+- **Gestion du changement** : accompagner l'intégration et la transformation culturelle nécessaires à l'adoption des solutions de dématérialisation au sein de l'État.
+
+---
+
+## 4. Attributions et fonctionnement de la Société Béninoise d'Infrastructures Numériques (SBIN S.A.)
+
+La Société Béninoise d'Infrastructures Numériques (SBIN S.A.) est l'opérateur public global de télécommunications du Bénin. Créée en 2018 par le décret n° 2018-552, l'entreprise a vu ses missions élargies pour dynamiser le secteur de la téléphonie et de l'internet face aux concurrents privés.
+
+**Rôle** : elle s'occupe des questions relatives au :
+
+- data center ;
+- déploiement de la fibre optique sur le territoire national (Backbone) ;
+- réseau RNA ;
+- réseau RBER.
+
+---
+
+## 5. Arrêté n° 011/MND/DC/SGM/CTJ/DAF/CJ/SA/024SGG du 27 août 2020 — attributions, organisation et fonctionnement des directions techniques
 
 **MINISTÈRE DU NUMÉRIQUE ET DE LA DIGITALISATION**
 01 BP 120 Cotonou – BÉNIN — Tél. : +229 21 31 22 27 — www.numerique.gouv.bj
@@ -224,7 +462,7 @@ Aurélie ADAM SOULÉ ZOUMAROU
 
 ---
 
-## 3. Décret n° 2021-308 du 09 juin 2021 — attributions, organisation et fonctionnement du Ministère
+## 6. Décret n° 2021-308 du 09 juin 2021 — attributions, organisation et fonctionnement du Ministère
 
 **RÉPUBLIQUE DU BÉNIN**
 
@@ -465,7 +703,7 @@ PR : 6 ; AN : 4 ; CC : 2 ; CS : 2 ; CES : 2 ; HCJ : 2 ; HAAC : 2 ; MEF : 2 ; MND
 
 ---
 
-## 4. Décret n° 2021-401 du 28 juillet 2021 — structure-type des ministères
+## 7. Décret n° 2021-401 du 28 juillet 2021 — structure-type des ministères
 
 **RÉPUBLIQUE DU BÉNIN**
 

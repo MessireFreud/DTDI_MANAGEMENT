@@ -24,16 +24,16 @@ def stream_response(text: str):
 
 
 def render_message(role: str, content: str) -> None:
-    safe_content = html.escape(content).replace("\n", "<br>")
+    
     if role == "user":
         st.markdown(
-            f'<div class="user-message"><div class="msg-label">Votre demande</div>{safe_content}</div>',
+            f'<div class="user-message"><div class="msg-label">Votre demande</div>{content}</div>',
             unsafe_allow_html=True,
         )
         return
 
     st.markdown(
-        f'<div class="assistant-message"><div class="msg-label">Assistant MTDI</div>{safe_content}</div>',
+        f'<div class="assistant-message"><div class="msg-label">Assistant MTDI</div>{content}</div>',
         unsafe_allow_html=True,
     )
 
