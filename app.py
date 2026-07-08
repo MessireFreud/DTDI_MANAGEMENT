@@ -5,7 +5,7 @@ from main_freud import ask
 
 # Configuration page
 st.set_page_config(
-    page_title="Assistant MTDI - Orientation Administrative",
+    page_title="SIOU - Orientation Administrative",
     page_icon="🏛️",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -33,7 +33,7 @@ def render_message(role: str, content: str) -> None:
         return
 
     st.markdown(
-        f'<div class="assistant-message"><div class="msg-label">Assistant MTDI</div>{safe_content}</div>',
+        f'<div class="assistant-message"><div class="msg-label">SIOU</div>{safe_content}</div>',
         unsafe_allow_html=True,
     )
 
@@ -305,8 +305,8 @@ st.markdown("""
 # En-tete institutionnel
 st.markdown("""
     <div class="hero">
-        <div class="badge">SIOU-MTDI • Orientation en amont</div>
-        <h1>Assistant virtuel d'accueil du Ministère de la Transformation Digitale et de l'Innovation</h1>
+        <div class="badge">SIOU • Orientation en amont</div>
+        <h1>Système Intelligent d'Orientation des Usagers</h1>
         <p class="subtitle">Service d'orientation administrative pour citoyens, entreprises et agents publics : identification de la bonne direction, clarification des procédures et information sur les activités du ministère.</p>
     </div>
 """, unsafe_allow_html=True)
@@ -358,7 +358,7 @@ if len(st.session_state.messages) > 0:
 else:
     st.markdown("""
         <div class="empty-state">
-            <h2>Bienvenue sur l'assistant d'orientation MTDI</h2>
+            <h2>Bienvenue sur SIOU</h2>
             <p>Exposez votre besoin administratif et recevez une orientation claire vers la direction compétente.</p>
             <p>Précisez votre profil (citoyen, entreprise, agent public) pour une réponse plus ciblée.</p>
         </div>
@@ -387,13 +387,18 @@ if prompt:
     with st.spinner("Analyse de votre demande en cours..."):
         try:
             response = ask(prompt)
-            streamed_response = st.write_stream(stream_response(response))
+            response_text = response if isinstance(response, str) else ""
+            streamed_response = st.write_stream(stream_response(response_text))
         except Exception as e:
-            response = "Une erreur technique est survenue. Veuillez reformuler votre demande ou réessayer dans un instant."
-            streamed_response = response
+            response_text = "Une erreur technique est survenue. Veuillez reformuler votre demande ou réessayer dans un instant."
+            streamed_response = response_text
 
-    if streamed_response is None:
-        streamed_response = response
+    if isinstance(streamed_response, list):
+        streamed_response = "".join(str(part) for part in streamed_response)
+    elif streamed_response is None:
+        streamed_response = response_text
+    elif not isinstance(streamed_response, str):
+        streamed_response = str(streamed_response)
 
     add_message("assistant", streamed_response)
     st.rerun()
@@ -401,7 +406,7 @@ if prompt:
 # Footer
 st.markdown("""
     <div class="footer">
-        <p>Plateforme d'assistance conversationnelle • Ministère de la Transformation Digitale et de l'Innovation</p>
+        <p>Plateforme d'assistance conversationnelle SIOU • Ministère de la Transformation Digitale et de l'Innovation</p>
         <p style="margin-top: 0.35rem; font-size: 0.74rem;">Conçu pour l'orientation en amont des démarches publiques dans le cadre du projet SIOU-MTDI.</p>
     </div>
 """, unsafe_allow_html=True)

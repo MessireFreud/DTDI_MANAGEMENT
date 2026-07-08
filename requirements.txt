@@ -1,3 +1,8 @@
 streamlit
 huggingface_hub
 python-dotenv
+langchain
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+faiss-cpu
