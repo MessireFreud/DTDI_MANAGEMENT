@@ -1,3 +1,5 @@
 streamlit
 huggingface_hub
 python-dotenv
+langchain
+langchain_huggingface
